@@ -34,9 +34,17 @@
 
       <section class="col-md-9">
         <div class="row g-4">
+          <!-- form calon 01 -->
           <div class="col-md-6">
             <div class="card-custom p-4 h-100">
-              <span class="badge-nomor px-3 py-1 d-inline-block mb-3">Calon 01</span>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge-nomor px-3 py-1">Calon 01</span>
+                <img id="previewCalon1" src="assets/img/calon/budi.jpg" alt="Foto Calon 01" class="rounded bg-light" style="width: 64px; height: 64px; object-fit: cover; object-position: top;">
+              </div>
+              <div class="mb-3">
+                <label class="form-label small fw-semibold">Foto Calon</label>
+                <input type="file" accept="image/*" class="form-control input-custom" onchange="gantiPreviewFoto(this, 'previewCalon1')">
+              </div>
               <div class="mb-3">
                 <label class="form-label small fw-semibold">Nama Calon</label>
                 <input type="text" class="form-control input-custom" value="Budi Santoso">
@@ -49,13 +57,21 @@
                 <label class="form-label small fw-semibold">Misi</label>
                 <textarea class="form-control input-custom" rows="3">Meningkatkan layanan warga dan mengembangkan UMKM desa.</textarea>
               </div>
-              <button type="button" class="btn btn-utama w-100" onclick="notifSimpan('Profil Calon 01 berhasil diperbarui.')">Simpan Perubahan</button>
+              <button type="button" class="btn btn-utama w-100" onclick="notifSimpan('Profil dan foto Calon 01 berhasil diperbarui.')">Simpan Perubahan</button>
             </div>
           </div>
 
+          <!-- form calon 02 -->
           <div class="col-md-6">
             <div class="card-custom p-4 h-100">
-              <span class="badge-nomor px-3 py-1 d-inline-block mb-3">Calon 02</span>
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <span class="badge-nomor px-3 py-1">Calon 02</span>
+                <img id="previewCalon2" src="assets/img/calon/dewi.jpg" alt="Foto Calon 02" class="rounded bg-light" style="width: 64px; height: 64px; object-fit: cover; object-position: top;">
+              </div>
+              <div class="mb-3">
+                <label class="form-label small fw-semibold">Foto Calon</label>
+                <input type="file" accept="image/*" class="form-control input-custom" onchange="gantiPreviewFoto(this, 'previewCalon2')">
+              </div>
               <div class="mb-3">
                 <label class="form-label small fw-semibold">Nama Calon</label>
                 <input type="text" class="form-control input-custom" value="Dewi Lestari">
@@ -68,7 +84,7 @@
                 <label class="form-label small fw-semibold">Misi</label>
                 <textarea class="form-control input-custom" rows="3">Memperkuat pertanian dan memperluas pelatihan keterampilan.</textarea>
               </div>
-              <button type="button" class="btn btn-utama w-100" onclick="notifSimpan('Profil Calon 02 berhasil diperbarui.')">Simpan Perubahan</button>
+              <button type="button" class="btn btn-utama w-100" onclick="notifSimpan('Profil dan foto Calon 02 berhasil diperbarui.')">Simpan Perubahan</button>
             </div>
           </div>
         </div>

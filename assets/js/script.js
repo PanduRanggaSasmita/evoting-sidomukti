@@ -65,3 +65,10 @@ if (formLoginAdmin) {
 function notifSimpan(pesan) {
   alert(pesan);
 }
+
+// 5. pratinjau foto calon saat pilih file gambar (admin-calon.html)
+function gantiPreviewFoto(input, idGambar) {
+  if (input.files && input.files[0]) {
+    document.getElementById(idGambar).src = URL.createObjectURL(input.files[0]);
+  }
+}
