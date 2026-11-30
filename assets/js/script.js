@@ -29,7 +29,8 @@ if (formLoginPemilih) {
 }
 
 // 2. modal konfirmasi di bilik suara (bilik-suara.html)
-function bukaKonfirmasi(nomor, nama) {
+function bukaKonfirmasi(nomor, nama, foto) {
+  document.getElementById("modalFotoCalon").src = foto;
   document.getElementById("modalNomorCalon").textContent = "Calon " + nomor;
   document.getElementById("modalNamaCalon").textContent = nama;
   document.getElementById("modalDeskripsi").textContent =
