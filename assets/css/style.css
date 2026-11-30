@@ -1,0 +1,89 @@
+:root {
+  --navy: #1e3a8a;
+  --navy-hover: #1d4ed8;
+  --bg-page: #f8fafc;
+  --bg-input: #f1f5f9;
+  --calon-1: #1e3a8a;
+  --calon-2: #0d9488;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-page);
+  color: #1e293b;
+}
+
+.card-custom {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+}
+
+.input-custom {
+  background-color: var(--bg-input);
+  border: 1px solid transparent;
+  border-radius: 8px;
+}
+
+.input-custom:focus {
+  background-color: #ffffff;
+  border-color: var(--navy);
+  box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.15);
+}
+
+.btn-utama {
+  background: linear-gradient(135deg, var(--navy), var(--navy-hover));
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.btn-utama:hover {
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 12px rgba(30, 58, 138, 0.2);
+}
+
+/* dipakai di bilik suara & quick count */
+.card-calon {
+  border-radius: 12px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-calon:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(15, 23, 42, 0.08);
+}
+
+.badge-nomor {
+  background-color: var(--bg-input);
+  color: var(--navy);
+  font-weight: 700;
+  border-radius: 8px;
+}
+
+.bg-calon-1 { background-color: var(--calon-1) !important; }
+.bg-calon-2 { background-color: var(--calon-2) !important; }
+
+/* menu aktif sidebar admin */
+.menu-admin .list-group-item {
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 4px;
+  color: #334155;
+}
+
+.menu-admin .list-group-item.active {
+  background-color: var(--navy);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+@media print {
+  .no-print { display: none !important; }
+}

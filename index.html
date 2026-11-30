@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Pemilih - E-Voting Desa Sidomukti</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="d-flex flex-column justify-content-center align-items-center min-vh-100 p-3">
+
+  <p class="text-muted small mb-3">E-Voting Desa Sidomukti</p>
+
+  <main class="card-custom p-4 p-md-5 w-100" style="max-width: 430px;">
+    <h1 class="h4 fw-bold mb-1">Masuk Pemilih - Pilkades Sidomukti</h1>
+    <p class="text-muted small mb-4">Gunakan NIK dan kode DPT yang diberikan panitia.</p>
+
+    <div id="alertLogin" class="alert alert-danger py-2 small d-none" role="alert"></div>
+
+    <form id="formLoginPemilih" novalidate>
+      <div class="mb-3">
+        <label for="inputNik" class="form-label fw-semibold small">NIK (16 Digit)</label>
+        <input type="text" id="inputNik" class="form-control input-custom py-2" maxlength="16" placeholder="Masukkan 16 digit NIK" required>
+      </div>
+
+      <div class="mb-4">
+        <label for="inputKodeDpt" class="form-label fw-semibold small">Kode DPT</label>
+        <input type="text" id="inputKodeDpt" class="form-control input-custom py-2" placeholder="Masukkan kode DPT" required>
+      </div>
+
+      <button type="submit" class="btn btn-utama w-100 py-2 fw-semibold">Masuk Bilik Suara</button>
+    </form>
+
+    <div class="d-flex justify-content-center gap-3 mt-3 small">
+      <a href="login-admin.html" class="text-decoration-none" style="color: var(--navy);">Akses Panitia / Admin</a>
+      <span class="text-muted">&bull;</span>
+      <a href="quick-count.html" class="text-decoration-none text-muted">Quick Count</a>
+    </div>
+  </main>
+
+  <p class="text-muted small mt-3">Kendala akses? Hubungi panitia pemilihan desa.</p>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
